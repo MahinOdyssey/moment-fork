@@ -84,7 +84,7 @@ export function formatMoment(m, format) {
 }
 
 export function expandFormat(format, locale) {
-    var i = 5;
+    var i = 10;
 
     function replaceLongDateFormatTokens(input) {
         return locale.longDateFormat(input) || input;
